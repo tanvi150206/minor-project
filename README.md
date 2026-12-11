@@ -1,6 +1,6 @@
 # 📚 Personalized Study Companion
 
-An AI-powered, personalized learning platform that helps students study smarter using their own course materials. Upload your study documents, ask questions, take adaptive quizzes, track your progress, and get personalized study recommendations — all powered by local LLMs and RAG (Retrieval-Augmented Generation).
+An AI-powered, personalized learning platform that helps students study smarter using their own course materials. Upload your study documents, ask questions, take adaptive quizzes, track your progress, and get personalized study recommendations — all powered by local LLMs and RAG (Retrieval-Augmented Generation). 
 
 ## ✨ Features
 
@@ -148,7 +148,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 - Built with [Streamlit](https://streamlit.io/)
 - Powered by [Ollama](https://ollama.com/) and [ChromaDB](https://docs.trychroma.com/)
 - Embeddings via [sentence-transformers](https://www.sbert.net/)
-
+- Made by Tanvi Rawat(entirely from scratch) 💪🙌
 ---
 
 Made with ❤️ for students who want to study smarter, not harder.
